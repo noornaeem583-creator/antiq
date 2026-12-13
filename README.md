@@ -1,2 +1,3 @@
-# antiq
-Antiq contact links page
+# Antiq
+
+Contact links page for Antika.
